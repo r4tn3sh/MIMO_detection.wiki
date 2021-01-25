@@ -1,1 +1,1 @@
-Welcome to the MIMO_detection wiki!
+Welcome to the "MIMO detection" wiki!
